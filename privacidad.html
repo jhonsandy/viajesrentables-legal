@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politica de Privacidad - Viajes Rentables</title>
+<style>
+  :root {
+    --ink: #241f16;
+    --ink-muted: #6c6250;
+    --ground: #f6f1e6;
+    --surface: #ffffff;
+    --accent: #5c7a3a;
+    --line: #ddd3bd;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #f3ecdd;
+      --ink-muted: #b2a68d;
+      --ground: #17140f;
+      --surface: #201a13;
+      --accent: #93ab68;
+      --line: #362e21;
+    }
+  }
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+  .surface {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 32px 36px;
+  }
+  h1 { font-size: 28px; margin-top: 0; }
+  h2 { font-size: 19px; margin-top: 32px; border-top: 1px solid var(--line); padding-top: 20px; }
+  a { color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--ink-muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.03em; }
+  blockquote { color: var(--ink-muted); border-left: 3px solid var(--accent); margin: 0 0 24px; padding: 4px 0 4px 16px; font-size: 14px; }
+  .nav { font-size: 14px; margin-bottom: 20px; }
+  .nav a { margin-right: 16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav"><a href="privacidad.html">Privacidad (ES)</a><a href="terminos.html">Terminos (ES)</a><a href="privacy.html">Privacy (EN)</a><a href="terms.html">Terms (EN)</a></div>
+  <div class="surface">
+    <h1>Política de Privacidad — Viajes Rentables</h1>
+<blockquote>
+<p><strong>Borrador.</strong> Este documento lo redactó un asistente de IA a pedido del desarrollador y describe con precisión el funcionamiento técnico actual de la app. No reemplaza el asesoramiento de un abogado — revisalo con uno antes de publicarlo, especialmente si vas a operar en la Unión Europea (GDPR) o California (CCPA).</p>
+</blockquote>
+<p><strong>Última actualización:</strong> 31 de agosto de 2026</p>
+<p><strong>Responsable:</strong> Juan Aguirre
+<strong>Contacto:</strong> juandomingoaguirre2929@gmail.com</p>
+<h2>1. Resumen</h2>
+<p>Viajes Rentables es una herramienta para que conductores de plataformas de transporte (Uber, DiDi, Cabify y similares) calculen si un viaje es rentable antes de aceptarlo. Esta política explica qué información maneja la app y cómo.</p>
+<p><strong>En una frase:</strong> Viajes Rentables no recolecta, no envía ni comparte ningún dato personal con nosotros ni con terceros. Todo lo que la app lee o guardás vos (los datos de la oferta de viaje, tus vehículos, tu historial, tus objetivos de rentabilidad, tu idioma preferido) se procesa y se guarda únicamente en tu propio dispositivo. La única conexión a internet que hace la app es para procesar el pago de la suscripción a través de Google Play.</p>
+<h2>2. Cómo lee los datos del viaje</h2>
+<p>Para no obligarte a tipear a mano el precio, la distancia y el tiempo de cada oferta, la app puede leer esa información directamente de la pantalla de la app de la plataforma (Uber Driver, DiDi Conductor, Cabify Driver) mientras la estás mirando. Esto funciona así, enteramente en tu teléfono:</p>
+<ol>
+<li>Un servicio de accesibilidad detecta únicamente <strong>qué app está en primer plano</strong> (por ejemplo, si es Uber Driver) — no lee el contenido de ninguna pantalla por esta vía.</li>
+<li>Cuando corresponde, la app toma una captura de la pantalla actual y le aplica reconocimiento de texto (OCR) <strong>en el propio dispositivo</strong>, usando una librería de Google (ML Kit) que corre sin conexión a internet.</li>
+<li>El texto reconocido (precio, distancia, tiempo) se usa al instante para calcular la rentabilidad, y se descarta — no se guarda la captura de pantalla, no se sube a ningún servidor, no la vemos nosotros ni nadie más.</li>
+</ol>
+<p>La app nunca lee pantallas de otras apps que no sean las de plataformas de transporte compatibles, y ese procesamiento no ocurre mientras estás usando cualquier otra app.</p>
+<h2>3. Qué datos guarda la app y dónde</h2>
+<p>La app no tiene servidores propios donde guarde tu información. No existe backend nuestro, no existe base de datos remota, no existe cuenta de usuario. Todo se almacena localmente en tu teléfono, usando el almacenamiento privado de la aplicación en Android:</p>
+<table>
+<thead>
+<tr>
+<th>Dato</th>
+<th>Dónde se guarda</th>
+<th>Sale de tu dispositivo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vehículos que configurás (marca, modelo, consumos, costos, foto)</td>
+<td>Base de datos y almacenamiento local del dispositivo</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Viajes que analizás (precio, distancia, tiempo, resultado)</td>
+<td>Base de datos local del dispositivo</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Tus objetivos de rentabilidad (ganancia mínima por hora/km/viaje)</td>
+<td>Preferencias locales del dispositivo</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Idioma elegido</td>
+<td>Preferencias locales del dispositivo</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Estado de tu suscripción (activa/en prueba/vencida)</td>
+<td>Preferencias locales del dispositivo, y los servidores de Google Play (ver sección 4)</td>
+<td>Solo hacia Google Play, para procesar el pago</td>
+</tr>
+</tbody>
+</table>
+<p>Nada de esto es información personal identificable en el sentido legal del término: no incluye tu nombre, tu email, tu ubicación ni ningún dato que te identifique a vos como persona, salvo que vos mismo decidas escribir algo así en un campo de texto libre (por ejemplo, en el nombre de un vehículo) o la foto que elijas para él.</p>
+<h2>4. Suscripción y pagos</h2>
+<p>Si elegís suscribirte a la versión Premium, el pago se procesa <strong>exclusivamente a través de Google Play Billing</strong> — nosotros nunca vemos ni almacenamos tu tarjeta ni ningún dato de pago. Esa es la única función de la app que necesita conexión a internet. Google Play, como procesador del pago, maneja esos datos según su propia política de privacidad.</p>
+<h2>5. Qué NO hace la app</h2>
+<ul>
+<li>No pide ni usa tu ubicación (GPS).</li>
+<li>No usa cámara, micrófono ni contactos. La foto de vehículo que agregás la elegís vos de tu galería mediante el selector nativo de Android, sin darle a la app acceso al resto de tus fotos.</li>
+<li>No sube ni comparte capturas de pantalla, ni las guarda una vez procesadas.</li>
+<li>No usa herramientas de analítica de terceros (Google Analytics, Firebase Analytics, etc.).</li>
+<li>No muestra publicidad ni comparte datos con redes publicitarias.</li>
+<li>No vende ni comparte tu información con terceros.</li>
+<li>No tiene sistema de cuentas ni login propio — no te pedimos email ni contraseña para usar la app.</li>
+<li>No se conecta a los servidores ni a las APIs internas de Uber, DiDi, Cabify ni ninguna otra plataforma — solo lee lo que ya se muestra en tu propia pantalla, de la forma descrita en la sección 2.</li>
+<li>No está afiliada, respaldada ni asociada con Uber, Bolt, DiDi, Cabify ni ninguna otra plataforma de transporte. Es una herramienta independiente creada por un tercero.</li>
+</ul>
+<h2>6. Eliminación de tus datos</h2>
+<p>Como todos tus datos viven exclusivamente en tu dispositivo, podés eliminarlos en cualquier momento vos mismo, sin necesidad de contactarnos:</p>
+<ul>
+<li><strong>Borrar todo:</strong> desinstalá la aplicación. Esto elimina permanentemente todos los vehículos, viajes e historial guardados.</li>
+<li><strong>Borrar un vehículo o un viaje puntual:</strong> usá las opciones de eliminar dentro de la propia app.</li>
+</ul>
+<p>No existe una copia de tus datos en ningún otro lugar que podamos borrar por vos, porque nunca salieron de tu teléfono (con la única excepción del estado de tu suscripción, que administra Google Play).</p>
+<h2>7. Menores de edad</h2>
+<p>La app no está dirigida a menores de edad y no está diseñada para ser usada por ellos, dado que su propósito es asistir a personas que conducen profesionalmente.</p>
+<h2>8. Cambios futuros a esta política</h2>
+<p>Si en el futuro la app incorpora funciones que requieran procesar más datos, o de otra forma — por ejemplo, un asistente con inteligencia artificial, sincronización entre dispositivos, o soporte para nuevas plataformas de transporte — esta política se actualizará antes de que esas funciones estén disponibles, y se te va a notificar dentro de la app.</p>
+<h2>9. Tus derechos</h2>
+<p>Como la app no recolecta información personal en sus propios servidores, la mayoría de los derechos de acceso, rectificación o eliminación de datos (por ejemplo, bajo GDPR o CCPA) no aplican en la práctica más allá de lo que ya podés hacer vos mismo desde el dispositivo (sección 6). Si tenés alguna consulta o inquietud sobre privacidad, podés escribir a juandomingoaguirre2929@gmail.com.</p>
+<h2>10. Contacto</h2>
+<p>Por cualquier consulta sobre esta política: <strong>juandomingoaguirre2929@gmail.com</strong></p>
+  </div>
+</div>
+</body>
+</html>

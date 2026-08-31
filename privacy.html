@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy - Viajes Rentables</title>
+<style>
+  :root {
+    --ink: #241f16;
+    --ink-muted: #6c6250;
+    --ground: #f6f1e6;
+    --surface: #ffffff;
+    --accent: #5c7a3a;
+    --line: #ddd3bd;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #f3ecdd;
+      --ink-muted: #b2a68d;
+      --ground: #17140f;
+      --surface: #201a13;
+      --accent: #93ab68;
+      --line: #362e21;
+    }
+  }
+  body {
+    margin: 0;
+    background: var(--ground);
+    color: var(--ink);
+    font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+  .surface {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 32px 36px;
+  }
+  h1 { font-size: 28px; margin-top: 0; }
+  h2 { font-size: 19px; margin-top: 32px; border-top: 1px solid var(--line); padding-top: 20px; }
+  a { color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--ink-muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.03em; }
+  blockquote { color: var(--ink-muted); border-left: 3px solid var(--accent); margin: 0 0 24px; padding: 4px 0 4px 16px; font-size: 14px; }
+  .nav { font-size: 14px; margin-bottom: 20px; }
+  .nav a { margin-right: 16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav"><a href="privacidad.html">Privacidad (ES)</a><a href="terminos.html">Terminos (ES)</a><a href="privacy.html">Privacy (EN)</a><a href="terms.html">Terms (EN)</a></div>
+  <div class="surface">
+    <h1>Privacy Policy — Viajes Rentables</h1>
+<blockquote>
+<p><strong>Draft.</strong> This document was written by an AI assistant at the developer's request and accurately describes the app's current technical behavior. It does not replace legal advice — have it reviewed by a lawyer before publishing, especially if you plan to operate in the European Union (GDPR) or California (CCPA).</p>
+</blockquote>
+<p><strong>Last updated:</strong> August 31, 2026</p>
+<p><strong>Data controller:</strong> Juan Aguirre
+<strong>Contact:</strong> juandomingoaguirre2929@gmail.com</p>
+<h2>1. Summary</h2>
+<p>Viajes Rentables is a tool that helps ride-hailing drivers (Uber, DiDi, Cabify and similar platforms) calculate whether a trip is profitable before accepting it. This policy explains what information the app handles and how.</p>
+<p><strong>In one sentence:</strong> Viajes Rentables does not collect, send, or share any personal data with us or with third parties. Everything the app reads or you store (trip offer data, your vehicles, history, profitability targets, preferred language) is processed and stored only on your own device. The app's only internet connection is to process your subscription payment through Google Play.</p>
+<h2>2. How it reads trip data</h2>
+<p>So you don't have to type in the price, distance, and time of every offer by hand, the app can read that information directly from the ride-hailing app's screen (Uber Driver, DiDi Conductor, Cabify Driver) while you're looking at it. This happens entirely on your phone:</p>
+<ol>
+<li>An accessibility service only detects <strong>which app is in the foreground</strong> (e.g., whether it's Uber Driver) — it does not read any screen's content through this API.</li>
+<li>When relevant, the app takes a screenshot of the current screen and runs on-device text recognition (OCR) on it, using a Google library (ML Kit) that runs fully offline.</li>
+<li>The recognized text (price, distance, time) is used instantly to calculate profitability and then discarded — the screenshot itself is never saved, never uploaded anywhere, and never seen by us or anyone else.</li>
+</ol>
+<p>The app never reads screens from any app other than the supported ride-hailing driver apps, and this processing never happens while you're using any other app.</p>
+<h2>3. What data the app stores, and where</h2>
+<p>The app has no servers of its own where it stores your information. There is no backend of ours, no remote database, no user account. Everything is stored locally on your phone, using the app's private storage on Android:</p>
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Where it's stored</th>
+<th>Leaves your device</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vehicles you configure (brand, model, fuel consumption, costs, photo)</td>
+<td>Local database and storage on the device</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Trips you analyze (price, distance, time, result)</td>
+<td>Local database on the device</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Your profitability targets (minimum profit per hour/km/trip)</td>
+<td>Local device preferences</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Chosen language</td>
+<td>Local device preferences</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Your subscription status (active/trial/expired)</td>
+<td>Local device preferences, and Google Play's servers (see section 4)</td>
+<td>Only to Google Play, to process payment</td>
+</tr>
+</tbody>
+</table>
+<p>None of this is personally identifiable information in the legal sense: it does not include your name, email, location, or anything that identifies you as a person, unless you yourself choose to type something like that into a free-text field (for example, in a vehicle's name) or the photo you pick for it.</p>
+<h2>4. Subscription and payments</h2>
+<p>If you choose to subscribe to the Premium version, payment is processed <strong>exclusively through Google Play Billing</strong> — we never see or store your card or any payment details. This is the only feature of the app that requires an internet connection. Google Play, as the payment processor, handles that data under its own privacy policy.</p>
+<h2>5. What the app does NOT do</h2>
+<ul>
+<li>It does not request or use your location (GPS).</li>
+<li>It does not use the camera, microphone, or contacts. The vehicle photo you add is picked by you from your own gallery through Android's native picker, without giving the app access to the rest of your photos.</li>
+<li>It does not upload or share screenshots, nor keep them once processed.</li>
+<li>It does not use third-party analytics tools (Google Analytics, Firebase Analytics, etc.).</li>
+<li>It does not show ads or share data with ad networks.</li>
+<li>It does not sell or share your information with third parties.</li>
+<li>It has no account system or login of its own — we do not ask for your email or password to use the app.</li>
+<li>It does not connect to Uber's, DiDi's, Cabify's, or any other platform's servers or internal APIs — it only reads what's already shown on your own screen, as described in section 2.</li>
+<li>It is not affiliated with, endorsed by, or associated with Uber, Bolt, DiDi, Cabify, or any other ride-hailing platform. It is an independent tool built by a third party.</li>
+</ul>
+<h2>6. Deleting your data</h2>
+<p>Since all your data lives exclusively on your device, you can delete it yourself at any time, without needing to contact us:</p>
+<ul>
+<li><strong>Delete everything:</strong> uninstall the app. This permanently removes all saved vehicles, trips, and history.</li>
+<li><strong>Delete a single vehicle or trip:</strong> use the delete options inside the app itself.</li>
+</ul>
+<p>There is no copy of your data anywhere else that we could delete on your behalf, because it never left your phone (with the sole exception of your subscription status, managed by Google Play).</p>
+<h2>7. Minors</h2>
+<p>The app is not directed at minors and is not designed for use by them, given that its purpose is to assist people who drive professionally.</p>
+<h2>8. Future changes to this policy</h2>
+<p>If the app adds features in the future that require processing more data, or in a different way — for example, an AI assistant, cross-device sync, or support for new ride-hailing platforms — this policy will be updated before those features become available, and you'll be notified inside the app.</p>
+<h2>9. Your rights</h2>
+<p>Since the app does not collect personal information on its own servers, most rights to access, correct, or delete data (for example, under GDPR or CCPA) do not apply in practice beyond what you can already do yourself from the device (section 6). If you have a question or concern about privacy, you can write to juandomingoaguirre2929@gmail.com.</p>
+<h2>10. Contact</h2>
+<p>For any questions about this policy: <strong>juandomingoaguirre2929@gmail.com</strong></p>
+  </div>
+</div>
+</body>
+</html>
